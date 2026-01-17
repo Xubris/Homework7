@@ -47,7 +47,7 @@ public class Main {
         double total=0;
         while (true){
             month++;
-            total+=15000;
+            total+=15_000;
             if (month % 7 ==0){
                 double interest= total*0.07;
                 total+=interest;
