@@ -10,13 +10,13 @@ public class Main {
         //Задание№2.1
         int km=500;
         do {
-            System.out.println("Держитесь! Осталось "+km+" метров.");
+            System.out.println("Держитесь! Пройдено "+km+" метров.");
             km=km+500;
         }while (km<=42195);
         System.out.println("Молодец!");
         //Задание№2.2
         for (int m=500; m<=42195; m=m+500){
-            System.out.println("Держись! Осталось "+m+" метров.");
+            System.out.println("Держись! Пройдено "+m+" метров.");
         }
         //Задание№3.1
         int budget=1300;
@@ -25,7 +25,7 @@ public class Main {
         int parkingRate=100;
         while (remainingAmount>=parkingRate){
             currentDay++;
-            if (currentDay %5==0) {
+            if (currentDay % 5 == 0) {
                 System.out.println("День "+currentDay+": бесплатно (осталось:"+remainingAmount+"р.)");
                 continue;}
                 remainingAmount-=parkingRate;
@@ -35,34 +35,31 @@ public class Main {
         int budgett=1300;
         int remainingAmountt=budgett;
         int parkingRatee=100;
-        int currentDayy=0;
         for (int day=1; remainingAmountt>=parkingRatee; day++){
-            if (day %5==0){
+            if (day % 5 == 0){
                 System.out.println("День "+day+": бесплатно (осталось:"+remainingAmountt+"р.)");
-                currentDayy=day;
                 continue;}
             remainingAmountt-=parkingRatee;
             System.out.println("День "+day+": оплачено 100р (осталось:"+remainingAmountt+"р.)");
-            currentDayy=day;
         }
         //Задание№4
         int month =0;
-        int total=0;
+        double total=0;
         while (true){
             month++;
             total+=15000;
-            if (month % 6 ==0){
+            if (month % 7 ==0){
                 double interest= total*0.07;
                 total+=interest;
             }
-            System.out.println("Месяц:"+month+",Сумма:"+total);
-            if (total>=12000000){
+            System.out.println("Месяц:"+month+",Сумма:"+String.format("%,.2f", total));
+            if (total>=12_000_000){
                 break;
             }
         }
         System.out.println("Цель достигнута.");
         System.out.println("Потребовалось месяцев:"+month);
-        System.out.println("Итоговая сумма:"+total);
+        System.out.println("Итоговая сумма:"+String.format("%,.2f", total));
         //Задание№5
         int charge=20;
         int minutes=0;
